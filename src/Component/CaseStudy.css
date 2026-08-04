@@ -1,0 +1,159 @@
+/* Case Study Section */
+.casestudy-section {
+  padding: 48px 24px 72px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.casestudy-container {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.casestudy-card {
+  position: relative;
+  background: #0d57e2;
+  background: linear-gradient(135deg, #0d57e2 0%, #0843b6 100%);
+  border-radius: 24px;
+  padding: 44px 48px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  overflow: hidden;
+  box-shadow: 0 16px 36px -8px rgba(13, 87, 226, 0.3);
+}
+
+/* Watermark Background Decorative */
+.watermark-bg {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 240px;
+  height: 240px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.casestudy-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.casestudy-eyebrow {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #93c5fd;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.casestudy-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 28px;
+  letter-spacing: -0.5px;
+}
+
+/* Steps List */
+.casestudy-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.step-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.step-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.step-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.2px;
+}
+
+.step-description {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #dbeafe;
+  margin: 0;
+  max-width: 440px;
+}
+
+/* Right Image Showcase Frame */
+.casestudy-image-wrapper {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.image-frame {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 18px;
+  padding: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.casestudy-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 900px) {
+  .casestudy-card {
+    grid-template-columns: 1fr;
+    padding: 32px 24px;
+    gap: 32px;
+    border-radius: 20px;
+  }
+
+  .casestudy-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .step-description {
+    max-width: 100%;
+  }
+}
