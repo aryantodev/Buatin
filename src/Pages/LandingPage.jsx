@@ -10,7 +10,7 @@ import Faq from '../Component/Faq';
 
 import Footer from '../Component/Footer';
 import ScrollToTop from '../Component/ScrollToTop';
-import heroImg from '../assets/hero.png';
+import heroImg from '../assets/Hero.png';
 import './LandingPage.css';
 
 // Counter component for animated count-up
